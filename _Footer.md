@@ -1,0 +1,5 @@
+You will need to install the Love2D framework if you haven't already. Use your package manager or download it from the website. Once that is done, you will need to clone the repository with git to the desired directory. To clone a repository, you first have to check if you have git. Type `git --version` in the terminal. If it returns an error, you don't have git. Install it with your package manager or the GUI installer available in their website.
+
+Once you have done that you should go to the desired directory you want the template to go in. To do that, you need to navigate using the `cd` command followed by the next directory. If I want to clone the repository in my ~/Documents/Love2D-projects folder I will type `cd Documents`, `cd Love2D-projects`. 
+
+When you have navigated to the desired directory, you need to clone the repository. Using the `git clone` command followed by `https://github.com/wariomale/Top-Down-template-Love2D.git`. Once the process has been finished, you can open your IDE of choice (atom, vscode), and start coding!
