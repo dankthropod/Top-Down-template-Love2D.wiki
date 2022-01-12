@@ -1,1 +1,1 @@
-WIP
+# Contributions are closed until further notice
